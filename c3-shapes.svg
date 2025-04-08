@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   version="1.1"
+   id="svg1"
+   width="600"
+   height="600"
+   viewBox="0 0 600 600"
+   sodipodi:docname="c3.svg"
+   inkscape:version="1.4 (e7c3feb1, 2024-10-09)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.58878051"
+     inkscape:cx="230.1367"
+     inkscape:cy="252.21623"
+     inkscape:window-width="1512"
+     inkscape:window-height="916"
+     inkscape:window-x="0"
+     inkscape:window-y="38"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <rect
+     id="rect1"
+     x="0"
+     y="0"
+     width="600"
+     height="72"
+     fill="#000000"
+     stroke-width="0.07" />
+  <rect
+     id="rect1-6"
+     x="0"
+     y="528"
+     width="600"
+     height="72"
+     fill="#000000"
+     stroke-width="0.07" />
+  <rect
+     id="rect2-4-3"
+     x="0"
+     y="72"
+     width="72"
+     height="456"
+     fill="#000000"
+     stroke-width="0.18" />
+  <rect
+     id="rect2-4-8"
+     x="265"
+     y="72"
+     width="72"
+     height="456"
+     fill="#000000"
+     stroke-width="0.18" />
+  <rect
+     id="rect2-4"
+     x="528"
+     y="72"
+     width="72"
+     height="456"
+     fill="#000000"
+     stroke-width="0.18" />
+  <rect
+     id="rect3"
+     x="133"
+     y="198"
+     width="133"
+     height="214"
+     fill="#000000"
+     stroke-width="0.18" />
+  <rect
+     id="rect4"
+     x="404"
+     y="198"
+     width="62"
+     height="80"
+     fill="#000000"
+     stroke-width="0.20" />
+  <rect
+     id="rect4-8"
+     x="404"
+     y="332"
+     width="62"
+     height="80"
+     fill="#000000"
+     stroke-width="0.20" />
+  <rect
+     id="rect3-9"
+     x="335"
+     y="198"
+     width="69"
+     height="214"
+     fill="#000000"
+     stroke-width="0.13" />
+</svg>
